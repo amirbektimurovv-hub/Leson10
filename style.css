@@ -1,0 +1,45 @@
+.contayner{
+display: flex;
+justify-content: space-around;
+height: 100px;
+width: 100%;
+
+}
+.amir{
+display: flex;
+justify-content: center;
+width: 301px;
+height: 77px;
+margin: 30px auto;
+}
+.baxa{
+    display: flex;
+    justify-content: center;
+    background-color: brown;
+    width: 558px;
+    height: 452px;
+align-items: center;
+gap: 70px;
+color: aliceblue;
+
+
+}
+.main{
+display: flex;
+justify-content: center;
+margin-top: 20px;
+justify-content: space-around;
+
+}
+.contayner2{
+display: flex;
+justify-content: space-around;
+height: 100px;
+width: 100%;
+    
+}
+span{
+margin-top: 30px;
+
+
+}
